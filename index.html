@@ -248,7 +248,7 @@ canvas { display: block; width: 100%; height: clamp(160px, 38vw, 260px); touch-a
     clearTimeout(toastTimer);
     toast.classList.remove('is-visible');
     toast.classList.add('is-loading');
-    toast.textContent = '処理中…';
+    toast.textContent = '処理…';
     setTimeout(() => {
       form.reset();
       signer.setCustomValidity('');
